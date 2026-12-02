@@ -1090,32 +1090,32 @@
           "odds_ratio": 0.97,
           "lo": 0.9,
           "hi": 1.05,
-          "p_value": 0.4674416149108289,
+          "p_value": 0.508311732155534,
           "display": "0.97 (95% CI 0.90 to 1.05)"
         },
         "no_car": {
           "label": "More households without a car (above the city median, 27%)",
           "odds_ratio": 1.01,
           "lo": 0.93,
-          "hi": 1.1,
-          "p_value": 0.791408702377931,
-          "display": "1.01 (95% CI 0.93 to 1.10)"
+          "hi": 1.11,
+          "p_value": 0.7155926040126224,
+          "display": "1.02 (95% CI 0.93 to 1.11)"
         },
         "kids": {
           "label": "More school-age children (above the city median, 15% of residents)",
           "odds_ratio": 0.99,
           "lo": 0.92,
           "hi": 1.06,
-          "p_value": 0.7101526305736023,
-          "display": "0.99 (95% CI 0.92 to 1.06)"
+          "p_value": 0.6800723113212745,
+          "display": "0.98 (95% CI 0.91 to 1.06)"
         },
         "all_three": {
           "label": "All three: poverty area, more car-free homes and more school-age kids",
           "odds_ratio": 0.96,
           "lo": 0.88,
           "hi": 1.04,
-          "p_value": 0.3149715458780096,
-          "display": "0.96 (95% CI 0.88 to 1.04)"
+          "p_value": 0.3417877846190338,
+          "display": "0.96 (95% CI 0.89 to 1.04)"
         }
       }
     }
