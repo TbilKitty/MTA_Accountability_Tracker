@@ -1090,7 +1090,7 @@
           "odds_ratio": 0.97,
           "lo": 0.9,
           "hi": 1.05,
-          "p_value": 0.508311732155517,
+          "p_value": 0.4844985416973282,
           "display": "0.97 (95% CI 0.90 to 1.05)"
         },
         "no_car": {
@@ -1098,15 +1098,15 @@
           "odds_ratio": 1.02,
           "lo": 0.93,
           "hi": 1.11,
-          "p_value": 0.7155926040126287,
-          "display": "1.02 (95% CI 0.93 to 1.11)"
+          "p_value": 0.7690273272393451,
+          "display": "1.01 (95% CI 0.93 to 1.11)"
         },
         "kids": {
           "label": "More school-age children (above the city median, 15% of residents)",
           "odds_ratio": 0.98,
           "lo": 0.91,
           "hi": 1.06,
-          "p_value": 0.6800723113212921,
+          "p_value": 0.6555924825251876,
           "display": "0.98 (95% CI 0.91 to 1.06)"
         },
         "all_three": {
@@ -1114,8 +1114,8 @@
           "odds_ratio": 0.96,
           "lo": 0.89,
           "hi": 1.04,
-          "p_value": 0.34178778461905046,
-          "display": "0.96 (95% CI 0.89 to 1.04)"
+          "p_value": 0.3005045156983116,
+          "display": "0.96 (95% CI 0.88 to 1.04)"
         }
       }
     }
