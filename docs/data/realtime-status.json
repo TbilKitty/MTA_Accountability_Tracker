@@ -1,14 +1,14 @@
 {
-  "last_success_utc": "2026-12-06T08:15:22+00:00",
+  "last_success_utc": "2026-12-06T08:30:29+00:00",
   "agency": "mta-maryland",
-  "feed_timestamp_utc": "2026-12-06T08:15:22+00:00",
-  "trip_updates_entities": 340,
-  "vehicle_positions_entities": 116,
-  "sampled_prediction_count_this_run": 1362,
+  "feed_timestamp_utc": "2026-12-06T08:30:20+00:00",
+  "trip_updates_entities": 345,
+  "vehicle_positions_entities": 108,
+  "sampled_prediction_count_this_run": 1593,
   "samples_without_computable_delay_this_run": 0,
-  "prediction_samples_last_7_days": 5433500,
-  "predicted_over_5_min_samples_last_7_days": 869497,
-  "predicted_over_15_min_samples_last_7_days": 196420,
+  "prediction_samples_last_7_days": 5435093,
+  "predicted_over_5_min_samples_last_7_days": 869605,
+  "predicted_over_15_min_samples_last_7_days": 196439,
   "published_days": [
     {
       "date_utc": "2026-11-30",
@@ -42,8 +42,8 @@
     },
     {
       "date_utc": "2026-12-06",
-      "records": 25152,
-      "bytes": 2029794
+      "records": 25290,
+      "bytes": 2040984
     }
   ],
   "verified_late_arrivals": null,
@@ -51,72 +51,150 @@
   "methodology": "Forecast observations; delays may be explicit, derived from GTFS stop_times and start_date, or unknown. Same trip/stop may recur across polls. No-show detection is not enabled.",
   "latest_prediction_samples": [
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
       "stop_id": "14173",
       "event_type": "arrival",
-      "predicted_delay_seconds": 1004,
+      "predicted_delay_seconds": 1076,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:53:44+00:00",
+      "predicted_time_utc": "2026-12-06T08:54:56+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
       "stop_id": "14220",
       "event_type": "arrival",
-      "predicted_delay_seconds": 998,
+      "predicted_delay_seconds": 1070,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:55:13+00:00",
+      "predicted_time_utc": "2026-12-06T08:56:25+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "2507",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 1016,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:07:56+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
       "stop_id": "3321",
       "event_type": "arrival",
-      "predicted_delay_seconds": 939,
+      "predicted_delay_seconds": 1011,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:59:06+00:00",
+      "predicted_time_utc": "2026-12-06T09:00:18+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
       "stop_id": "3322",
       "event_type": "arrival",
-      "predicted_delay_seconds": 937,
+      "predicted_delay_seconds": 1009,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:59:30+00:00",
+      "predicted_time_utc": "2026-12-06T09:00:42+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
       "stop_id": "12444",
       "event_type": "arrival",
-      "predicted_delay_seconds": 928,
+      "predicted_delay_seconds": 1000,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:59:56+00:00",
+      "predicted_time_utc": "2026-12-06T09:01:08+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "8868",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 981,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:02:12+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3324",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 978,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:04:35+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "12445",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 966,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:03:27+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3310",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 938,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:35:38+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "11175",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 929,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:46:09+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -129,7 +207,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -142,7 +220,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -155,7 +233,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -168,20 +246,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "4909",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 906,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:16:16+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -194,46 +259,59 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "12671",
+      "stop_id": "11435",
       "event_type": "arrival",
-      "predicted_delay_seconds": 897,
+      "predicted_delay_seconds": 903,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:20:07+00:00",
+      "predicted_time_utc": "2026-12-06T08:37:14+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "12592",
+      "stop_id": "3340",
       "event_type": "arrival",
-      "predicted_delay_seconds": 895,
+      "predicted_delay_seconds": 902,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:16:53+00:00",
+      "predicted_time_utc": "2026-12-06T08:36:46+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "13686",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4107933",
+      "route_id": "14498",
+      "route_name": "163",
+      "stop_id": "14171",
       "event_type": "arrival",
-      "predicted_delay_seconds": 895,
+      "predicted_delay_seconds": 901,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:19:55+00:00",
+      "predicted_time_utc": "2026-12-06T08:58:56+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3309",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 892,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:34:39+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -246,7 +324,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -259,20 +337,59 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "12397",
+      "stop_id": "11437",
       "event_type": "arrival",
-      "predicted_delay_seconds": 874,
+      "predicted_delay_seconds": 887,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:15:25+00:00",
+      "predicted_time_utc": "2026-12-06T08:37:55+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3308",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 886,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:33:42+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3313",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 880,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:38:13+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3317",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 876,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:44:36+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -285,20 +402,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3310",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 869,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:34:29+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -311,7 +415,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "3314",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 868,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:38:34+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -324,7 +441,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -337,7 +454,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -350,20 +467,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "11175",
+      "stop_id": "12673",
       "event_type": "arrival",
-      "predicted_delay_seconds": 857,
+      "predicted_delay_seconds": 858,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:44:57+00:00",
+      "predicted_time_utc": "2026-12-06T08:38:55+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -376,7 +493,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "14069",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 849,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:39:11+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -389,7 +519,33 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "12426",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 846,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:32:18+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "12040",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 846,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:32:40+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -402,7 +558,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -415,7 +571,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4097878",
+      "route_id": "11665",
+      "route_name": "75",
+      "stop_id": "14119",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 838,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T08:40:14+00:00",
+      "vehicle_seen_in_same_snapshot": true,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -428,33 +597,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "11435",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 834,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:36:05+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3340",
+      "stop_id": "11428",
       "event_type": "arrival",
       "predicted_delay_seconds": 833,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:35:37+00:00",
+      "predicted_time_utc": "2026-12-06T08:31:26+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -467,33 +623,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3309",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 824,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:33:31+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4720",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 819,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:16:22+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -506,33 +636,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3308",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 818,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:32:34+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "11437",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 818,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:36:46+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -545,7 +649,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -558,46 +662,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4722",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 811,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:16:39+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3313",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 811,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:37:04+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4719",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 809,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:15:58+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -610,33 +675,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4723",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 807,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:16:46+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "3317",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 807,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:43:27+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -649,20 +688,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4724",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 802,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:17:01+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -675,20 +701,20 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4097878",
       "route_id": "11665",
       "route_name": "75",
-      "stop_id": "3314",
+      "stop_id": "11174",
       "event_type": "arrival",
-      "predicted_delay_seconds": 799,
+      "predicted_delay_seconds": 801,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:37:25+00:00",
+      "predicted_time_utc": "2026-12-06T08:30:31+00:00",
       "vehicle_seen_in_same_snapshot": true,
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -701,7 +727,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -714,7 +740,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
@@ -727,7 +753,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -740,33 +766,7 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "12673",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 788,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:37:45+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4109500",
-      "route_id": "11734",
-      "route_name": "CityLink BLUE",
-      "stop_id": "4393",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 786,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:17:06+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
       "trip_id": "4107857",
       "route_id": "14498",
       "route_name": "163",
@@ -779,55 +779,55 @@
       "classification": "prediction_only_not_confirmed_arrival"
     },
     {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "14069",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 780,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:38:02+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "12426",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 777,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:31:09+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4097878",
-      "route_id": "11665",
-      "route_name": "75",
-      "stop_id": "12040",
-      "event_type": "arrival",
-      "predicted_delay_seconds": 777,
-      "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:31:31+00:00",
-      "vehicle_seen_in_same_snapshot": true,
-      "classification": "prediction_only_not_confirmed_arrival"
-    },
-    {
-      "sampled_at_utc": "2026-12-06T08:15:22+00:00",
-      "trip_id": "4107933",
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4107858",
       "route_id": "14498",
       "route_name": "163",
-      "stop_id": "14171",
+      "stop_id": "3784",
       "event_type": "arrival",
       "predicted_delay_seconds": 777,
       "delay_method": "derived_from_static_schedule",
-      "predicted_time_utc": "2026-12-06T08:56:52+00:00",
-      "vehicle_seen_in_same_snapshot": true,
+      "predicted_time_utc": "2026-12-06T09:55:38+00:00",
+      "vehicle_seen_in_same_snapshot": false,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4107857",
+      "route_id": "14498",
+      "route_name": "163",
+      "stop_id": "3787",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 768,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:37:14+00:00",
+      "vehicle_seen_in_same_snapshot": false,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4107857",
+      "route_id": "14498",
+      "route_name": "163",
+      "stop_id": "14172",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 740,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:14:26+00:00",
+      "vehicle_seen_in_same_snapshot": false,
+      "classification": "prediction_only_not_confirmed_arrival"
+    },
+    {
+      "sampled_at_utc": "2026-12-06T08:30:29+00:00",
+      "trip_id": "4107857",
+      "route_id": "14498",
+      "route_name": "163",
+      "stop_id": "3850",
+      "event_type": "arrival",
+      "predicted_delay_seconds": 730,
+      "delay_method": "derived_from_static_schedule",
+      "predicted_time_utc": "2026-12-06T09:38:01+00:00",
+      "vehicle_seen_in_same_snapshot": false,
       "classification": "prediction_only_not_confirmed_arrival"
     }
   ]
