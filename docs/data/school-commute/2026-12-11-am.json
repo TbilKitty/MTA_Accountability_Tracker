@@ -1,0 +1,43 @@
+{
+ "service_date": "2026-12-11",
+ "window": "am",
+ "school_day": true,
+ "coverage": {
+  "collection_started_local": "2026-12-11T05:10:27-05:00",
+  "window_start_local": "06:00",
+  "window_end_local": "09:30",
+  "polls_attempted": 560,
+  "polls_succeeded": 560,
+  "feed_errors": 0,
+  "first_errors": [],
+  "distinct_vehicles_seen": 550,
+  "vehicles_on_unscheduled_trip_ids": 233,
+  "raw_archive": {
+   "bundle": "2026-12-11-am.tar.gz",
+   "files": 701,
+   "sha256": "8d226117d732e356e3a35f9f08b8619ce47e01533798e175d5be2f1b5af14a64",
+   "bytes": 28885325
+  }
+ },
+ "scheduled_trips": 1515,
+ "trips_operated": 1234,
+ "trips_canceled_by_mta": 260,
+ "trips_no_realtime_record": 21,
+ "trips_not_monitored": 0,
+ "scheduled_stop_events": 8479,
+ "monitored_stop_events": 8479,
+ "measured_stop_events": 5467,
+ "on_time": 4186,
+ "early": 275,
+ "late_7_to_15_min": 820,
+ "late_over_15_min": 186,
+ "canceled_by_mta": 1518,
+ "no_realtime_record": 128,
+ "skipped_stops": 86,
+ "pct_on_time": 76.6,
+ "pct_early": 5.0,
+ "pct_late_over_7_min": 18.4,
+ "pct_late_over_15_min": 3.4,
+ "pct_failed_15min_or_missing": 25.8,
+ "median_delay_min": 2.6
+}
