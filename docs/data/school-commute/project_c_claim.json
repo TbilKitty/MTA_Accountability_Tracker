@@ -3,126 +3,126 @@
     "on_time": {
       "label": "On time",
       "color": "#FFB81C",
-      "count": 96175,
-      "pct": 61.7,
+      "count": 99639,
+      "pct": 62.0,
       "display": "62%"
     },
     "early": {
       "label": "Early (2+ min)",
       "color": "#C9C9C9",
-      "count": 8089,
-      "pct": 5.2,
+      "count": 8464,
+      "pct": 5.3,
       "display": "5%"
     },
     "late": {
       "label": "Late (7 to 15 min)",
       "color": "#EE7D8B",
-      "count": 22531,
-      "pct": 14.5,
+      "count": 23018,
+      "pct": 14.3,
       "display": "14%"
     },
     "severely_late": {
       "label": "Very late (15+ min)",
       "color": "#C8102E",
-      "count": 6213,
-      "pct": 4.0,
+      "count": 6283,
+      "pct": 3.9,
       "display": "4%"
     },
     "canceled": {
       "label": "Canceled",
       "color": "#111111",
-      "count": 22831,
-      "pct": 14.7,
-      "display": "15%"
+      "count": 23236,
+      "pct": 14.5,
+      "display": "14%"
     }
   },
-  "school_mornings": 32,
+  "school_mornings": 33,
   "first_date": "2026-10-30",
-  "last_date": "2026-12-21",
-  "scheduled_arrivals": 155839,
-  "pct_on_time": 61.7,
-  "pct_canceled_or_late": 33.1,
+  "last_date": "2026-12-22",
+  "scheduled_arrivals": 160640,
+  "pct_on_time": 62.0,
+  "pct_canceled_or_late": 32.7,
   "pct_on_time_by_half_hour": {
-    "6:00": 75.6,
-    "6:30": 70.9,
-    "7:00": 66.1,
-    "7:30": 58.4,
-    "8:00": 53.4,
-    "8:30": 52.8,
-    "9:00": 56.9
+    "6:00": 75.7,
+    "6:30": 71.0,
+    "7:00": 66.2,
+    "7:30": 58.6,
+    "8:00": 53.9,
+    "8:30": 53.3,
+    "9:00": 57.5
   },
   "display": {
     "canceled_or_late": "33%",
     "on_time": "62%",
-    "on_time_8_to_9": "53%",
+    "on_time_8_to_9": "54%",
     "on_time_6": "76%"
   },
   "funnel": {
-    "scheduled": 188374,
+    "scheduled": 194451,
     "steps": [
       {
         "key": "canceled",
         "label": "Canceled by MTA",
-        "count": 22831,
-        "pct": 12.1
+        "count": 23236,
+        "pct": 11.9
       },
       {
         "key": "missing",
         "label": "Never showed up in MTA's live data",
-        "count": 1643,
+        "count": 1751,
         "pct": 0.9
       },
       {
         "key": "skipped",
         "label": "Stop skipped (flagged by MTA)",
-        "count": 2336,
+        "count": 2403,
         "pct": 1.2
       },
       {
         "key": "late",
         "label": "Late by more than 7 minutes",
-        "count": 28744,
-        "pct": 15.3
+        "count": 29301,
+        "pct": 15.1
       },
       {
         "key": "early",
         "label": "Left more than 2 minutes early",
-        "count": 8089,
-        "pct": 4.3
+        "count": 8464,
+        "pct": 4.4
       },
       {
         "key": "unverified",
         "label": "Couldn't confirm the time (GPS gap or fuzzy estimate)",
-        "count": 28556,
-        "pct": 15.2
+        "count": 29657,
+        "pct": 15.3
       }
     ],
-    "on_time": 96175,
-    "pct_on_time": 51.1,
+    "on_time": 99639,
+    "pct_on_time": 51.2,
     "display_on_time": "51%"
   },
   "drive_pasts": {
-    "visits": 226110,
-    "drove_past": 34824,
-    "pct_drove_past": 15.4,
+    "visits": 233899,
+    "drove_past": 36169,
+    "pct_drove_past": 15.5,
     "display": "15%"
   },
   "by_day": {
-    "best_pct": 20.9,
+    "best_pct": 20.0,
     "worst_pct": 45.9,
     "display": {
-      "best": "21%",
+      "best": "20%",
       "worst": "46%"
     }
   },
   "regular_buses": {
-    "buses": 1589,
+    "buses": 1590,
     "min_days": 8,
     "pct_on_time_every_day": 0.6,
-    "pct_failed_1_in_5_days": 77.8,
+    "pct_failed_1_in_5_days": 76.7,
     "display": {
       "on_time_every_day": "1%",
-      "failed_1_in_5_days": "78%"
+      "failed_1_in_5_days": "77%"
     }
   },
   "lateness": {
@@ -134,77 +134,77 @@
     }
   },
   "worst_routes": {
-    "routes_ranked": 53,
+    "routes_ranked": 54,
     "routes_40_plus": 7,
     "min_arrivals": 200,
     "top": [
       {
         "route": "150",
-        "pct_failed": 64.7
+        "pct_failed": 64.3
       },
       {
         "route": "120",
-        "pct_failed": 62.0
+        "pct_failed": 60.8
       },
       {
         "route": "40",
-        "pct_failed": 55.9
+        "pct_failed": 55.7
       },
       {
         "route": "CityLink LIME",
-        "pct_failed": 49.2
+        "pct_failed": 48.2
       },
       {
         "route": "CityLink BLUE",
-        "pct_failed": 45.5
+        "pct_failed": 44.9
       },
       {
         "route": "CityLink NAVY",
-        "pct_failed": 44.3
+        "pct_failed": 43.3
       },
       {
         "route": "CityLink RED",
-        "pct_failed": 42.3
+        "pct_failed": 41.5
       },
       {
         "route": "26",
-        "pct_failed": 39.8
-      },
-      {
-        "route": "CityLink GOLD",
         "pct_failed": 39.5
       },
       {
+        "route": "CityLink GOLD",
+        "pct_failed": 39.4
+      },
+      {
         "route": "56",
-        "pct_failed": 38.8
+        "pct_failed": 38.0
       }
     ]
   },
   "strength": {
     "failed_ci": {
-      "pct": 33.1,
-      "lo": 31.2,
-      "hi": 34.9,
+      "pct": 32.7,
+      "lo": 30.7,
+      "hi": 34.8,
       "display": "31% to 35%"
     },
     "on_time_ci": {
-      "pct": 61.7,
-      "lo": 60.0,
-      "hi": 63.5,
+      "pct": 62.0,
+      "lo": 60.1,
+      "hi": 63.8,
       "display": "60% to 64%"
     },
     "consistency": {
-      "blocks": 218,
+      "blocks": 225,
       "bar_pct": 20,
-      "pct_blocks_at_or_above": 83.0,
+      "pct_blocks_at_or_above": 82.2,
       "lowest_block_pct": 9.7,
-      "display": "83%"
+      "display": "82%"
     },
     "bell_on_time_ci": {
-      "pct": 53.1,
-      "lo": 50.9,
-      "hi": 55.3,
-      "display": "51% to 55%"
+      "pct": 53.6,
+      "lo": 51.3,
+      "hi": 56.0,
+      "display": "51% to 56%"
     }
   },
   "neighborhoods": {
@@ -212,101 +212,101 @@
       "poverty": {
         "label": "Poverty areas (20%+ below the poverty line)",
         "high": {
-          "pct": 34.5,
-          "lo": 32.6,
-          "hi": 36.3,
-          "display": "33% to 36%",
-          "arrivals": 76126,
+          "pct": 34.1,
+          "lo": 32.3,
+          "hi": 35.9,
+          "display": "32% to 36%",
+          "arrivals": 78439,
           "stops": 187,
           "tracts": 64
         },
         "rest": {
-          "pct": 31.8,
-          "lo": 30.1,
-          "hi": 33.1,
+          "pct": 31.4,
+          "lo": 29.7,
+          "hi": 32.7,
           "display": "30% to 33%",
-          "arrivals": 79713,
+          "arrivals": 82201,
           "stops": 187,
           "tracts": 69
         },
         "gap": {
           "diff": 2.7,
           "lo": 0.5,
-          "hi": 5.1,
-          "display": "+3 points (95% CI +0 to +5)"
+          "hi": 5.2,
+          "display": "+3 points (95% CI +1 to +5)"
         }
       },
       "no_car": {
         "label": "More households without a car (above the city median, 27%)",
         "high": {
-          "pct": 34.2,
-          "lo": 32.7,
-          "hi": 35.7,
-          "display": "33% to 36%",
-          "arrivals": 98255,
+          "pct": 33.8,
+          "lo": 32.3,
+          "hi": 35.2,
+          "display": "32% to 35%",
+          "arrivals": 101265,
           "stops": 215,
           "tracts": 66
         },
         "rest": {
-          "pct": 31.2,
-          "lo": 29.6,
-          "hi": 32.9,
-          "display": "30% to 33%",
-          "arrivals": 57584,
+          "pct": 30.9,
+          "lo": 29.2,
+          "hi": 32.6,
+          "display": "29% to 33%",
+          "arrivals": 59375,
           "stops": 159,
           "tracts": 67
         },
         "gap": {
-          "diff": 3.0,
-          "lo": 0.7,
-          "hi": 5.2,
+          "diff": 2.9,
+          "lo": 0.6,
+          "hi": 5.1,
           "display": "+3 points (95% CI +1 to +5)"
         }
       },
       "kids": {
         "label": "More school-age children (above the city median, 15% of residents)",
         "high": {
-          "pct": 33.1,
-          "lo": 31.4,
-          "hi": 34.8,
-          "display": "31% to 35%",
-          "arrivals": 73000,
+          "pct": 32.8,
+          "lo": 31.1,
+          "hi": 34.5,
+          "display": "31% to 34%",
+          "arrivals": 75252,
           "stops": 184,
           "tracts": 66
         },
         "rest": {
-          "pct": 33.1,
-          "lo": 31.3,
-          "hi": 34.7,
-          "display": "31% to 35%",
-          "arrivals": 82839,
+          "pct": 32.7,
+          "lo": 30.9,
+          "hi": 34.2,
+          "display": "31% to 34%",
+          "arrivals": 85388,
           "stops": 190,
           "tracts": 67
         },
         "gap": {
-          "diff": 0.0,
-          "lo": -2.2,
-          "hi": 2.5,
+          "diff": 0.1,
+          "lo": -2.1,
+          "hi": 2.6,
           "display": "+0 points (95% CI -2 to +3)"
         }
       },
       "all_three": {
         "label": "All three: poverty area, more car-free homes and more school-age kids",
         "high": {
-          "pct": 35.6,
-          "lo": 33.6,
-          "hi": 37.8,
-          "display": "34% to 38%",
-          "arrivals": 33434,
+          "pct": 35.2,
+          "lo": 33.3,
+          "hi": 37.4,
+          "display": "33% to 37%",
+          "arrivals": 34450,
           "stops": 77,
           "tracts": 23
         },
         "rest": {
-          "pct": 32.4,
-          "lo": 31.0,
-          "hi": 33.8,
-          "display": "31% to 34%",
-          "arrivals": 122405,
+          "pct": 32.0,
+          "lo": 30.7,
+          "hi": 33.3,
+          "display": "31% to 33%",
+          "arrivals": 126190,
           "stops": 297,
           "tracts": 110
         },
@@ -325,39 +325,39 @@
     "by_income_quarter": [
       {
         "group": "Lowest income",
-        "arrivals": 36130,
-        "pct": 33.8,
-        "lo": 30.8,
-        "hi": 36.6,
-        "display": "31% to 37%"
+        "arrivals": 37226,
+        "pct": 33.4,
+        "lo": 30.5,
+        "hi": 36.2,
+        "display": "30% to 36%"
       },
       {
         "group": "Lower middle",
-        "arrivals": 44365,
-        "pct": 34.0,
-        "lo": 31.6,
-        "hi": 36.5,
-        "display": "32% to 37%"
+        "arrivals": 45719,
+        "pct": 33.6,
+        "lo": 31.3,
+        "hi": 36.1,
+        "display": "31% to 36%"
       },
       {
         "group": "Upper middle",
-        "arrivals": 53323,
-        "pct": 32.4,
-        "lo": 30.2,
-        "hi": 33.7,
-        "display": "30% to 34%"
+        "arrivals": 54981,
+        "pct": 32.0,
+        "lo": 29.9,
+        "hi": 33.3,
+        "display": "30% to 33%"
       },
       {
         "group": "Highest income",
-        "arrivals": 21642,
-        "pct": 31.9,
-        "lo": 29.4,
-        "hi": 34.5,
-        "display": "29% to 35%"
+        "arrivals": 22325,
+        "pct": 31.5,
+        "lo": 28.9,
+        "hi": 34.1,
+        "display": "29% to 34%"
       }
     ]
   },
-  "pct_on_time_8_to_9": 53.1,
+  "pct_on_time_8_to_9": 53.6,
   "afternoon": {
     "breakdown": {
       "on_time": {
@@ -724,53 +724,53 @@
       "on_time": {
         "label": "On time",
         "color": "#FFB81C",
-        "count": 164041,
-        "pct": 53.0,
+        "count": 167505,
+        "pct": 53.3,
         "display": "53%"
       },
       "early": {
         "label": "Early (2+ min)",
         "color": "#C9C9C9",
-        "count": 16554,
-        "pct": 5.3,
+        "count": 16929,
+        "pct": 5.4,
         "display": "5%"
       },
       "late": {
         "label": "Late (7 to 15 min)",
         "color": "#EE7D8B",
-        "count": 49232,
-        "pct": 15.9,
+        "count": 49719,
+        "pct": 15.8,
         "display": "16%"
       },
       "severely_late": {
         "label": "Very late (15+ min)",
         "color": "#C8102E",
-        "count": 18696,
+        "count": 18766,
         "pct": 6.0,
         "display": "6%"
       },
       "canceled": {
         "label": "Canceled",
         "color": "#111111",
-        "count": 61100,
-        "pct": 19.7,
+        "count": 61505,
+        "pct": 19.6,
         "display": "20%"
       }
     },
-    "school_days": 32,
+    "school_days": 33,
     "first_date": "2026-10-30",
-    "last_date": "2026-12-21",
-    "scheduled_arrivals": 309623,
-    "pct_on_time": 53.0,
-    "pct_canceled_or_late": 41.7,
+    "last_date": "2026-12-22",
+    "scheduled_arrivals": 314424,
+    "pct_on_time": 53.3,
+    "pct_canceled_or_late": 41.3,
     "pct_on_time_by_half_hour": {
-      "6:00 AM": 75.6,
-      "6:30 AM": 70.9,
-      "7:00 AM": 66.1,
-      "7:30 AM": 58.4,
-      "8:00 AM": 53.4,
-      "8:30 AM": 52.8,
-      "9:00 AM": 56.9,
+      "6:00 AM": 75.7,
+      "6:30 AM": 71.0,
+      "7:00 AM": 66.2,
+      "7:30 AM": 58.6,
+      "8:00 AM": 53.9,
+      "8:30 AM": 53.3,
+      "9:00 AM": 57.5,
       "2:00 PM": 55.0,
       "2:30 PM": 43.8,
       "3:00 PM": 44.7,
@@ -780,72 +780,72 @@
       "5:00 PM": 43.4
     },
     "display": {
-      "canceled_or_late": "42%",
+      "canceled_or_late": "41%",
       "on_time": "53%"
     },
     "funnel": {
-      "scheduled": 374395,
+      "scheduled": 380472,
       "steps": [
         {
           "key": "canceled",
           "label": "Canceled by MTA",
-          "count": 61100,
-          "pct": 16.3
+          "count": 61505,
+          "pct": 16.2
         },
         {
           "key": "missing",
           "label": "Never showed up in MTA's live data",
-          "count": 3350,
+          "count": 3458,
           "pct": 0.9
         },
         {
           "key": "skipped",
           "label": "Stop skipped (flagged by MTA)",
-          "count": 4632,
+          "count": 4699,
           "pct": 1.2
         },
         {
           "key": "late",
           "label": "Late by more than 7 minutes",
-          "count": 67928,
-          "pct": 18.1
+          "count": 68485,
+          "pct": 18.0
         },
         {
           "key": "early",
           "label": "Left more than 2 minutes early",
-          "count": 16554,
+          "count": 16929,
           "pct": 4.4
         },
         {
           "key": "unverified",
           "label": "Couldn't confirm the time (GPS gap or fuzzy estimate)",
-          "count": 56790,
+          "count": 57891,
           "pct": 15.2
         }
       ],
-      "on_time": 164041,
-      "pct_on_time": 43.8,
+      "on_time": 167505,
+      "pct_on_time": 44.0,
       "display_on_time": "44%"
     },
     "drive_pasts": {
-      "visits": 434460,
-      "drove_past": 59981,
-      "pct_drove_past": 13.8,
+      "visits": 442249,
+      "drove_past": 61326,
+      "pct_drove_past": 13.9,
       "display": "14%"
     },
     "by_day": {
-      "best_pct": 20.9,
+      "best_pct": 20.0,
       "worst_pct": 62.2,
       "display": {
-        "best": "21%",
+        "best": "20%",
         "worst": "62%"
       }
     },
     "regular_buses": {
-      "buses": 3350,
+      "buses": 3351,
       "min_days": 8,
       "pct_on_time_every_day": 0.4,
-      "pct_failed_1_in_5_days": 81.1,
+      "pct_failed_1_in_5_days": 80.5,
       "display": {
         "on_time_every_day": "0%",
         "failed_1_in_5_days": "81%"
@@ -853,76 +853,76 @@
     },
     "lateness": {
       "median_min": 11.2,
-      "p90_min": 21.1,
+      "p90_min": 21.0,
       "display": {
         "median": "11",
         "p90": "21"
       }
     },
     "worst_routes": {
-      "routes_ranked": 52,
+      "routes_ranked": 53,
       "routes_40_plus": 27,
       "min_arrivals": 400,
       "top": [
         {
           "route": "CityLink RED",
-          "pct_failed": 52.6
-        },
-        {
-          "route": "CityLink LIME",
-          "pct_failed": 52.4
-        },
-        {
-          "route": "CityLink BLUE",
-          "pct_failed": 52.1
-        },
-        {
-          "route": "120",
           "pct_failed": 52.0
         },
         {
+          "route": "CityLink LIME",
+          "pct_failed": 51.9
+        },
+        {
+          "route": "CityLink BLUE",
+          "pct_failed": 51.7
+        },
+        {
+          "route": "120",
+          "pct_failed": 51.5
+        },
+        {
           "route": "53",
-          "pct_failed": 51.8
+          "pct_failed": 51.3
         },
         {
           "route": "40",
           "pct_failed": 50.2
         },
         {
-          "route": "CityLink GOLD",
-          "pct_failed": 47.9
+          "route": "150",
+          "pct_failed": 49.2
         },
         {
-          "route": "26",
+          "route": "CityLink GOLD",
           "pct_failed": 47.7
         },
         {
-          "route": "56",
-          "pct_failed": 46.7
+          "route": "26",
+          "pct_failed": 47.5
         },
         {
-          "route": "82",
-          "pct_failed": 46.4
+          "route": "56",
+          "pct_failed": 46.2
         }
       ]
     },
     "strength": {
       "failed_ci": {
-        "pct": 41.7,
-        "lo": 39.9,
-        "hi": 43.3,
+        "pct": 41.3,
+        "lo": 39.6,
+        "hi": 43.1,
         "display": "40% to 43%"
       },
       "on_time_ci": {
-        "pct": 53.0,
-        "lo": 51.5,
-        "hi": 54.6,
+        "pct": 53.3,
+        "lo": 51.7,
+        "hi": 54.8,
         "display": "52% to 55%"
       },
       "consistency": {
-        "blocks": 435,
+        "blocks": 442,
         "bar_pct": 20,
-        "pct_blocks_at_or_above": 91.5,
+        "pct_blocks_at_or_above": 91.0,
         "lowest_block_pct": 9.7,
         "display": "91%"
       },
@@ -940,20 +940,20 @@
         "poverty": {
           "label": "Poverty areas (20%+ below the poverty line)",
           "high": {
-            "pct": 42.5,
-            "lo": 40.9,
-            "hi": 44.1,
+            "pct": 42.2,
+            "lo": 40.6,
+            "hi": 43.8,
             "display": "41% to 44%",
-            "arrivals": 151028,
+            "arrivals": 153341,
             "stops": 209,
             "tracts": 67
           },
           "rest": {
-            "pct": 40.8,
-            "lo": 39.6,
-            "hi": 42.3,
-            "display": "40% to 42%",
-            "arrivals": 158595,
+            "pct": 40.5,
+            "lo": 39.3,
+            "hi": 42.0,
+            "display": "39% to 42%",
+            "arrivals": 161083,
             "stops": 221,
             "tracts": 71
           },
@@ -967,20 +967,20 @@
         "no_car": {
           "label": "More households without a car (above the city median, 27%)",
           "high": {
-            "pct": 41.7,
-            "lo": 40.6,
-            "hi": 43.4,
-            "display": "41% to 43%",
-            "arrivals": 194158,
+            "pct": 41.4,
+            "lo": 40.3,
+            "hi": 43.1,
+            "display": "40% to 43%",
+            "arrivals": 197168,
             "stops": 245,
             "tracts": 70
           },
           "rest": {
-            "pct": 41.6,
-            "lo": 40.0,
-            "hi": 43.2,
+            "pct": 41.2,
+            "lo": 39.7,
+            "hi": 42.9,
             "display": "40% to 43%",
-            "arrivals": 115465,
+            "arrivals": 117256,
             "stops": 185,
             "tracts": 68
           },
@@ -994,25 +994,25 @@
         "kids": {
           "label": "More school-age children (above the city median, 15% of residents)",
           "high": {
-            "pct": 42.2,
-            "lo": 40.8,
-            "hi": 43.6,
-            "display": "41% to 44%",
-            "arrivals": 145842,
+            "pct": 41.9,
+            "lo": 40.5,
+            "hi": 43.3,
+            "display": "40% to 43%",
+            "arrivals": 148094,
             "stops": 214,
             "tracts": 68
           },
           "rest": {
-            "pct": 41.2,
-            "lo": 39.9,
-            "hi": 43.1,
+            "pct": 40.9,
+            "lo": 39.6,
+            "hi": 42.7,
             "display": "40% to 43%",
-            "arrivals": 163781,
+            "arrivals": 166330,
             "stops": 216,
             "tracts": 70
           },
           "gap": {
-            "diff": 0.9,
+            "diff": 1.0,
             "lo": -1.3,
             "hi": 2.9,
             "display": "+1 points (95% CI -1 to +3)"
@@ -1021,28 +1021,28 @@
         "all_three": {
           "label": "All three: poverty area, more car-free homes and more school-age kids",
           "high": {
-            "pct": 43.2,
-            "lo": 41.9,
-            "hi": 45.2,
+            "pct": 42.9,
+            "lo": 41.6,
+            "hi": 44.9,
             "display": "42% to 45%",
-            "arrivals": 66668,
+            "arrivals": 67684,
             "stops": 88,
             "tracts": 24
           },
           "rest": {
-            "pct": 41.3,
-            "lo": 40.1,
-            "hi": 42.6,
-            "display": "40% to 43%",
-            "arrivals": 242955,
+            "pct": 40.9,
+            "lo": 39.7,
+            "hi": 42.3,
+            "display": "40% to 42%",
+            "arrivals": 246740,
             "stops": 342,
             "tracts": 114
           },
           "gap": {
-            "diff": 1.9,
-            "lo": -0.0,
-            "hi": 4.2,
-            "display": "+2 points (95% CI -0 to +4)"
+            "diff": 2.0,
+            "lo": 0.0,
+            "hi": 4.3,
+            "display": "+2 points (95% CI +0 to +4)"
           }
         }
       },
@@ -1053,34 +1053,34 @@
       "by_income_quarter": [
         {
           "group": "Lowest income",
-          "arrivals": 71074,
-          "pct": 42.1,
-          "lo": 39.5,
-          "hi": 44.8,
-          "display": "39% to 45%"
+          "arrivals": 72170,
+          "pct": 41.8,
+          "lo": 39.2,
+          "hi": 44.5,
+          "display": "39% to 44%"
         },
         {
           "group": "Lower middle",
-          "arrivals": 88540,
-          "pct": 42.4,
-          "lo": 40.6,
-          "hi": 44.2,
-          "display": "41% to 44%"
+          "arrivals": 89894,
+          "pct": 42.1,
+          "lo": 40.3,
+          "hi": 43.9,
+          "display": "40% to 44%"
         },
         {
           "group": "Upper middle",
-          "arrivals": 104864,
-          "pct": 40.5,
-          "lo": 38.9,
-          "hi": 42.7,
-          "display": "39% to 43%"
+          "arrivals": 106522,
+          "pct": 40.2,
+          "lo": 38.6,
+          "hi": 42.3,
+          "display": "39% to 42%"
         },
         {
           "group": "Highest income",
-          "arrivals": 44331,
-          "pct": 42.1,
-          "lo": 40.2,
-          "hi": 43.9,
+          "arrivals": 45014,
+          "pct": 41.7,
+          "lo": 39.8,
+          "hi": 43.6,
           "display": "40% to 44%"
         }
       ],
@@ -1090,7 +1090,7 @@
           "odds_ratio": 0.97,
           "lo": 0.9,
           "hi": 1.05,
-          "p_value": 0.4640911950029215,
+          "p_value": 0.4969492003750008,
           "display": "0.97 (95% CI 0.90 to 1.05)"
         },
         "no_car": {
@@ -1098,24 +1098,24 @@
           "odds_ratio": 1.01,
           "lo": 0.94,
           "hi": 1.1,
-          "p_value": 0.7061834641746054,
-          "display": "1.02 (95% CI 0.94 to 1.10)"
+          "p_value": 0.7253031616602604,
+          "display": "1.01 (95% CI 0.94 to 1.10)"
         },
         "kids": {
           "label": "More school-age children (above the city median, 15% of residents)",
-          "odds_ratio": 0.99,
+          "odds_ratio": 1.0,
           "lo": 0.93,
           "hi": 1.07,
-          "p_value": 0.9051467657471051,
+          "p_value": 0.9110037579501484,
           "display": "1.00 (95% CI 0.93 to 1.07)"
         },
         "all_three": {
           "label": "All three: poverty area, more car-free homes and more school-age kids",
           "odds_ratio": 0.97,
           "lo": 0.9,
-          "hi": 1.05,
-          "p_value": 0.41207569748967465,
-          "display": "0.97 (95% CI 0.90 to 1.05)"
+          "hi": 1.04,
+          "p_value": 0.40436736723646627,
+          "display": "0.97 (95% CI 0.90 to 1.04)"
         }
       }
     }
@@ -1124,13 +1124,13 @@
     "city_only": true,
     "stops_kept": 437,
     "stops_before": 618,
-    "arrivals_kept": 309623,
-    "arrivals_before": 418116,
+    "arrivals_kept": 314424,
+    "arrivals_before": 424656,
     "income_cuts": [
       43227,
       60313,
       79113
     ]
   },
-  "school_days": 32
+  "school_days": 33
 }
